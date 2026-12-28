@@ -52,4 +52,4 @@ documents, tokens and local paths.
 
 This starter and all its GoTipe packages are [MIT licensed](LICENSE-MIT).
 The first MIT versions of `@gotipe/block-editor` and `@gotipe/theme` are 0.1.7.
-For an older project, [check the versions in your lockfile](https://gotipe.com/docs/resources/licensing/).
+For an older project, [check the versions in your lockfile](https://github.com/veniameen/gotipe/blob/main/docs-site/resources/licensing.md#check-an-existing-installation).
