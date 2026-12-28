@@ -35,7 +35,7 @@ jobs:
           test -s out/index.html
           test -s out/draft/index.html
           test -d out/_next/static
-          cp LICENSE-MIT LICENSE-COMMERCIAL out/
+          cp LICENSE-MIT out/
       - name: Upload static demo
         if: github.repository == 'veniameen/gotipe-nextjs-editor-example' && github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'
         uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b # v4
