@@ -8,6 +8,10 @@ A Next.js App Router app with a GoTipe block editor.
 - At `/` a reload resets the example. For a tab draft, see `app/draft/page.tsx` and
   `app/draft/draft-editor.tsx`. Test with sample text at `/draft`. Type 1 after Draft A and
   reload the same tab. Expect Draft A1. The host writes JSON to sessionStorage on edits.
+- At `/review/plan`, use sample text only. Each document and revision has its own key.
+  Edit the first plan, open Notes and then Plan v2. Both conflict choices must preserve
+  the first draft. Run `npm run build`, `npx playwright install --only-shell chromium`
+  and `npm test`. For the Pages export also check the three review routes.
 - `onChange` gets the editor: read the document with `editor.getJSON()`, `editor.getMarkdown()`
   or `editor.getHTML()`. The app stores it; GoTipe has no storage of its own.
 - `BlockEditor` props, views and the page head: https://gotipe.com/docs/ui/block-editor.md

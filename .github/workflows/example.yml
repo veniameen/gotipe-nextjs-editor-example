@@ -27,13 +27,18 @@ jobs:
           cache: npm
       - run: npm ci --ignore-scripts --no-audit --no-fund
       - run: npm run build
-      - name: Check both preview pages
+      - run: npx playwright install --with-deps --only-shell chromium
+      - run: npm test
+      - name: Check the static preview pages
         env:
           GOTIPE_PAGES_BUILD: "1"
         run: |
           npm run build
           test -s out/index.html
           test -s out/draft/index.html
+          for page in plan notes update; do
+            test -s "out/review/$page/index.html"
+          done
           test -d out/_next/static
           cp LICENSE-MIT out/
       - name: Upload static demo
