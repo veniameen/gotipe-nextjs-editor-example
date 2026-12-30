@@ -1,0 +1,29 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.500
+GoTipe in Next.js. The first plan
+now says “Ship on Friday at noon”.
+
+00:00:04.500 --> 00:00:08.500
+In Notes, add “first” to “Call the team”.
+
+00:00:08.500 --> 00:00:12.500
+Plan v2 is available. The app asks which
+version to open before mounting the editor.
+
+00:00:12.500 --> 00:00:16.500
+Choose v2. Edit the new plan
+to read “Ship on Monday at six”.
+
+00:00:16.500 --> 00:00:19.250
+Reload Plan v1. Friday at noon.
+
+00:00:19.250 --> 00:00:22.000
+Reload Notes. Call the team first.
+
+00:00:22.000 --> 00:00:24.750
+Reload Plan v2. Monday at six.
+
+00:00:24.750 --> 00:00:30.000
+Each document and revision has its own key.
+Check the revision again on a real server.

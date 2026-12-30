@@ -13,6 +13,9 @@ origin can read it. There is no server copy. Undo starts fresh after a reload.
 
 ## When the server changes the plan
 
+[Watch both drafts survive a reload · 30 seconds](https://veniameen.github.io/gotipe-nextjs-editor-example/media/revisions.mp4)
+· [Captions](public/media/revisions.vtt) · AI-assisted walkthrough with captures from the running app.
+
 [Open Plan v1](https://veniameen.github.io/gotipe-nextjs-editor-example/review/plan/) in a fresh tab.
 This example uses static pages for two documents and two versions of the plan.
 
